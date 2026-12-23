@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "usbhub") (type "KiCad") (uri "${KIPRJMOD}/lib/usbhub.pretty") (options "") (descr ""))
+)
