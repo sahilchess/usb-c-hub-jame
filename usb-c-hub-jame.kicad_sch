@@ -2,9 +2,19 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 58818435-d4cf-4687-9114-429e2a656396)
+	(uuid "58818435-d4cf-4687-9114-429e2a656396")
 	(paper "A4")
 	(lib_symbols)
+	(text "oh no this is scary"
+		(exclude_from_sim no)
+		(at 146.812 91.44 0)
+		(effects
+			(font
+				(size 12.7 12.7)
+			)
+		)
+		(uuid "8b4048ae-1c21-4900-b1e7-cb012cabd9cd")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
